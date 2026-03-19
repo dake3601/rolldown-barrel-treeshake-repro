@@ -1,0 +1,14 @@
+{
+  "name": "rolldown-barrel-treeshake-repro",
+  "version": "1.0.0",
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "app"
+  ],
+  "scripts": {
+    "build": "npm run --workspace=app build",
+    "build:fixed": "npm run --workspace=app build:fixed",
+    "check": "npm run --workspace=app check"
+  }
+}

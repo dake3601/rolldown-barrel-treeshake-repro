@@ -1,0 +1,16 @@
+{
+  "name": "app",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "build:fixed": "vite build --config vite.config.fixed.js",
+    "check": "node check-output.js"
+  },
+  "dependencies": {
+    "my-lib": "1.0.0"
+  },
+  "devDependencies": {
+    "vite": "^8.0.1"
+  }
+}
